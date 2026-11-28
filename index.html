@@ -29,7 +29,7 @@
   <a class="skip-link" href="#main">Skip to content</a>
   <div class="page-shell">
     <header class="site-header">
-      <a class="wordmark" href="/" aria-label="voidhaze home"><img class="brand-mark" src="/assets/voidhaze-crest.png" alt="" width="72" height="72"><span>voidhaze</span></a>
+      <a class="wordmark" href="/" aria-label="voidhaze home"><img class="brand-mark" src="/assets/voidhaze-icon.png" alt="" width="48" height="48"><span>voidhaze</span></a>
       <nav class="site-nav" aria-label="Main navigation">
         <a href="/games/">Games</a><a href="/tools/">Tools</a><a href="/projects/">Projects</a><a href="/shed/">Script Shed</a>
       </nav>
@@ -44,18 +44,25 @@
           <div class="hero-actions"><a class="button primary" href="#collections">Explore the collection <span aria-hidden="true">↘</span></a><a class="button secondary" href="/tools/">Find a useful tool <span aria-hidden="true">→</span></a></div>
           <p class="hero-note"><span aria-hidden="true">[</span> Built by voidhaze. Powered by “what if?” <span aria-hidden="true">]</span></p>
         </div>
-        <div class="hero-showcase">
-          <a class="showcase-game" href="/games/">
-            <img src="/games/img/games-card.png" alt="A collage of the collection’s sci-fi, factory, and adventure game worlds" width="1672" height="941" fetchpriority="high">
-            <span class="showcase-top"><span class="small-label">THE PLAY SIDE</span><span class="round-arrow" aria-hidden="true">↗</span></span>
-            <span class="showcase-bottom"><span class="small-label">12 ORIGINAL BROWSER GAMES</span><strong>A dozen ways<br>to disappear for a bit.</strong></span>
-          </a>
-          <div class="showcase-pair">
-            <a class="mini-showcase tool-showcase" href="/tools/"><span class="small-label">THE USEFUL SIDE <span aria-hidden="true">↗</span></span><span class="code-art" aria-hidden="true">{<i>↗</i>}</span><strong>Small tools.<br>Real work.</strong><span class="mini-description">30 utilities, ready when you are.</span></a>
-            <a class="mini-showcase projects-showcase" href="/projects/"><span class="small-label">THE EXPERIMENTAL SIDE <span aria-hidden="true">↗</span></span><span class="code-art" aria-hidden="true">⌘</span><strong>Ideas to<br>explore.</strong><span class="mini-description">Worldbuilding, fan archives, and more.</span></a>
-          </div>
+        <div class="hero-crest">
+          <img src="/assets/voidhaze-crest.png"
+               srcset="/assets/voidhaze-crest.png 256w, /assets/voidhaze-crest-large.png 1254w"
+               sizes="(max-width: 620px) 234px, (max-width: 800px) 288px, 350px"
+               width="350" height="350" alt="voidhaze crest" fetchpriority="high">
         </div>
       </section>
+
+      <nav class="showcase-links" aria-label="Explore voidhaze">
+        <a class="showcase-game" href="/games/">
+          <img src="/games/img/games-card.png" alt="A collage of the collection’s sci-fi, factory, and adventure game worlds" width="1672" height="941">
+          <span class="showcase-top"><span class="small-label">THE PLAY SIDE</span><span class="round-arrow" aria-hidden="true">↗</span></span>
+          <span class="showcase-bottom"><span class="small-label">12 ORIGINAL BROWSER GAMES</span><strong>A dozen ways<br>to disappear for a bit.</strong></span>
+        </a>
+        <div class="showcase-pair">
+          <a class="mini-showcase tool-showcase" href="/tools/"><span class="small-label">THE USEFUL SIDE <span aria-hidden="true">↗</span></span><span class="code-art" aria-hidden="true">{<i>↗</i>}</span><strong>Small tools.<br>Real work.</strong><span class="mini-description">30 utilities, ready when you are.</span></a>
+          <a class="mini-showcase projects-showcase" href="/projects/"><span class="small-label">THE EXPERIMENTAL SIDE <span aria-hidden="true">↗</span></span><span class="code-art" aria-hidden="true">⌘</span><strong>Ideas to<br>explore.</strong><span class="mini-description">Worldbuilding, fan archives, and more.</span></a>
+        </div>
+      </nav>
 
       <section id="collections" class="collections section" aria-labelledby="collections-title">
         <div class="section-heading"><div><p class="eyebrow">FOUR WAYS IN</p><h2 id="collections-title">Pick your rabbit hole.</h2></div><p>Something to play. Something to use.<br>Something you didn’t know you needed.</p></div>
