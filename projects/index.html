@@ -125,20 +125,21 @@
     }
 
     .wordmark {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
       font-family: 'Outfit', sans-serif;
       font-size: 11px;
       font-weight: 700;
       letter-spacing: 0.26em;
       line-height: 1.35;
-      text-transform: uppercase;
       text-decoration: none;
       color: var(--text-muted);
       white-space: nowrap;
     }
 
-    .wordmark em {
-      color: var(--cyan);
-      font-style: normal;
+    .wordmark img {
+      flex: none;
     }
 
     .nav {
@@ -942,7 +943,7 @@
 <body>
   <div class="stage">
     <header>
-      <a class="wordmark" href="/">voidhaze</a>
+      <a class="wordmark" href="/" aria-label="voidhaze home"><img src="/assets/voidhaze-crest.png" alt="" width="40" height="40">voidhaze</a>
       <nav class="nav" aria-label="Project navigation">
         <a href="#featured">Featured</a>
         <a href="#minecraft-tools">Tools</a>

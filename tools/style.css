@@ -92,19 +92,14 @@ input {
 .brand-link {
   display: inline-flex;
   align-items: center;
+  gap: 10px;
   min-height: 40px;
   font-weight: 700;
   color: var(--ink);
 }
 
-.brand-link::before {
-  content: "";
-  width: 12px;
-  height: 12px;
-  margin-right: 10px;
-  border-radius: 50%;
-  background: var(--teal);
-  box-shadow: 0 0 18px rgba(45, 248, 230, 0.55);
+.brand-link img {
+  flex: none;
 }
 
 .nav-links {
